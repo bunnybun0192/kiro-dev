@@ -1,0 +1,7 @@
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+pytest>=8.0
+# Real p2p layer (optional for sim experiments)
+libp2p>=0.2.4
+trio>=0.25
